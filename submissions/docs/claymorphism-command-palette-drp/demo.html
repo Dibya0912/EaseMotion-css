@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claymorphism Command Palette</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="command-palette" aria-labelledby="palette-title">
+    <h1 id="palette-title">Command palette</h1>
+    <label for="command-search">Search commands</label>
+    <input id="command-search" class="command-palette__input" type="search" placeholder="Try settings" aria-controls="command-results" aria-expanded="true">
+    <ul id="command-results" class="command-palette__results" role="listbox" aria-label="Command results">
+      <li role="option" tabindex="0"><span>Open settings</span><kbd>Ctrl K</kbd></li>
+      <li role="option" tabindex="0"><span>View animations</span><kbd>Ctrl A</kbd></li>
+      <li role="option" tabindex="0"><span>Toggle theme</span><kbd>Ctrl T</kbd></li>
+    </ul>
+    <p class="hint">Use arrow keys to move, Enter to select, and Escape to close.</p>
+  </main>
+</body>
+</html>
